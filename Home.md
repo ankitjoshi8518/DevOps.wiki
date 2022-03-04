@@ -38,7 +38,6 @@ javadoc -d doc myclass.java    -- this creates html documentation for the applic
 
 Build process gets complex when multiple developers are developing the application. Build tools are used to simplify the process. Maven, Gradle, ANT can help automate (compile, document, package). Below is the configuration file for ANT.
 
-![image](https://user-images.githubusercontent.com/51059319/156701835-9c65130f-3370-4f38-8d7b-c21b82469768.png)
- 
+![image](https://user-images.githubusercontent.com/51059319/156702155-e5a9eaea-9e0e-465b-b79f-7d2af1a36de8.png)
 
 

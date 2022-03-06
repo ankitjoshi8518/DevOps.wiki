@@ -17,6 +17,9 @@ Working with Remote repository
 git remote add  reponame "URL"          # adding new remote repository. Name of the  repo is just for reference on local computer
 git push reponame <branch>
 
+git repository can also be cloned from a location to another.
+git clone /currentlocationofgitrepo /newlocation
+
 git clone https://URL
 git remote -v  # list of all remote repositories. If github project is cloned, remote repository is setup automatically with name Origin (original)
 git pull  # pull latest changes from the repository

@@ -16,6 +16,7 @@ Working with Remote repository
 
 git remote add  reponame "URL"          # adding new remote repository. Name of the  repo is just for reference on local computer
 git push reponame <branch>
+git push origin master
 
 git repository can also be cloned from a location to another.
 git clone /currentlocationofgitrepo /newlocation

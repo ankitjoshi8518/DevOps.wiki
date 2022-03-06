@@ -35,4 +35,6 @@ pip uninstall flask
 
 egg files can be used directly without extracting it. Wheel files needs to be extracted before it can be used.
 
+For production environments, flask should not be used. Use other web server such as Gunicorn. Other deployments for web servers can be done on uWSGI, Gevent or twisted web.
 
+gunicorn main:app -w 2   # run main.py file and application named: app with 2 workers

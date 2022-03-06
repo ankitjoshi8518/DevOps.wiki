@@ -16,5 +16,8 @@ Configuration file: /etc/httpd/conf/httpd.conf
 
 ![image](https://user-images.githubusercontent.com/51059319/156927850-4d57402c-6d7f-4af1-b6a1-254aeab0fedb.png)
 
+![image](https://user-images.githubusercontent.com/51059319/156939200-10c19ea3-8472-4f5b-874f-712b6ccc8d43.png)
+
+
 
 

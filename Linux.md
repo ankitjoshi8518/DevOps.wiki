@@ -64,7 +64,7 @@ PS1="MYSERVER:"
 ![image](https://user-images.githubusercontent.com/51059319/159410479-14844e2d-bd7d-4e98-8161-2934d74f1004.png)
 
 
-
+TO make any of the above change persistent add it to ~/.profile file
 
 
 

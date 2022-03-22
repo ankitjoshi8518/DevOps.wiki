@@ -66,6 +66,30 @@ PS1="MYSERVER:"
 
 TO make any of the above change persistent add it to ~/.profile file
 
+![image](https://user-images.githubusercontent.com/51059319/159560279-778f70d7-5170-4d26-8157-66d16f6c2153.png)
+
+![image](https://user-images.githubusercontent.com/51059319/159560535-5d0cc9d0-a63a-4065-b765-dee3ae404247.png)
+
+![image](https://user-images.githubusercontent.com/51059319/159560726-590aacc1-e54f-4ea7-aa7a-a73ab06f990e.png)
+
+![image](https://user-images.githubusercontent.com/51059319/159560856-be2549de-33db-4b5f-8719-e812952a1622.png)
+
+Removing a USB mouse generates the following data:
+![image](https://user-images.githubusercontent.com/51059319/159560972-40e53b84-4c14-433e-abbc-d1925a4928fc.png)
+
+![image](https://user-images.githubusercontent.com/51059319/159561058-15f5fb8b-1551-4e02-8371-ea8b010fa0b9.png)
+
+![image](https://user-images.githubusercontent.com/51059319/159561210-8febf157-3a02-4c4b-a2c9-38d77c7e367d.png)
+
+lscpu - shows CPU architecture details
+
+![image](https://user-images.githubusercontent.com/51059319/159561405-4099b452-47b8-4882-9700-dd4a0aca3a3b.png)
+
+![image](https://user-images.githubusercontent.com/51059319/159561557-3c78790f-198f-40ce-bf8f-825e3957751c.png)
+
+![image](https://user-images.githubusercontent.com/51059319/159561640-5c4a6046-559c-4c1a-bcdf-181ef792c851.png)
+
+![image](https://user-images.githubusercontent.com/51059319/159561689-61e897aa-3158-4d2d-87b0-1bca8c7bf36a.png)
 
 
 

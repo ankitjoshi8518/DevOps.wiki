@@ -91,6 +91,69 @@ lscpu - shows CPU architecture details
 
 ![image](https://user-images.githubusercontent.com/51059319/159561689-61e897aa-3158-4d2d-87b0-1bca8c7bf36a.png)
 
+LINUX BOOT PROCESS:
+![image](https://user-images.githubusercontent.com/51059319/159864173-05c19956-92f6-48b5-b396-b5dd3cebb53d.png)
+
+BOOT Power On Self Test - tests the hardware
+GRUB (boot loader) - provides option to load the operating system and then boot loads kernel into memory, supplies it with parameters and hand over control to the kernel
+Kernel initialization - Kernel initializes hardware, memory management tasks. THen looks for init task for kernel and user process. 
+Init calls systemd which mounts file systems and starts other operating system processses
+
+old OS like RHEL6 use sys5 over systemd
+ls -l /sbin/init
+
+![image](https://user-images.githubusercontent.com/51059319/159864891-4c38a917-7262-42d0-bdf7-9825d58ef2c2.png)
+
+Runlevel - 
+
+![image](https://user-images.githubusercontent.com/51059319/159865242-76a80fb7-134a-4b2e-b894-e9ba188f6153.png)
+
+![image](https://user-images.githubusercontent.com/51059319/159865334-c1ad0f0d-f846-4772-9619-91e3620d53fd.png)
+
+![image](https://user-images.githubusercontent.com/51059319/159865376-97ca8130-fc54-41dd-aa71-ab9c5a19d420.png)
+
+![image](https://user-images.githubusercontent.com/51059319/159865585-db104409-610f-4c57-9270-5288f29493b6.png)
+
+TYPES OF FILES IN LINUX:
+
+1) REGULAR: Text, data images, config files, etc
+
+2) DIRECTORY- Stores other files and directories within, ex. home dir
+
+3) SPECIAL FILES: 1) character files - represents devices under /dev ex. mouse, keyboard 2) block files- files representing block devices (RAM/HDD) this reads or writes to data in blocks 3) Links: hard links associates 2 or more file names that share same block of data on physical disk. They both are considered as different file and deleting the link deletes the associated files while soft links or symbolic links are just pointers. When deleting soft links, actual data is preserved, only pointer is deleted  4) Socket FIles: special file that allows communication between 2 processes 5) Named pipe: allows connecting one process as input to another. Data flow is unidirectional
+
+IDENTIFYING FILE TYPES:
+
+file /home/ankit
+
+![image](https://user-images.githubusercontent.com/51059319/159866881-9a23b59c-54eb-47b3-8452-43cdc90a4521.png)
+
+![image](https://user-images.githubusercontent.com/51059319/159866954-b3469836-34a8-4160-8c4b-1e6d6f008c8b.png)
+
+DIRECTORY HIERARCHY:
+
+Root user's home directory is at /root
+/opt - any third party programs. ex web apps
+/mnt - temporary mount location. Mount drives here and copy data to /tmp then unmount
+/tmp - store temp data .. use it and delete it
+/media - removable drives/external media are mounted here
+
+df -hP shows mounted file systems
+
+/dev - external hard disks, mouse, keyboards
+/bin - Basic programs and binaries cp mv and other basic commands
+/etc - store most of config files 
+/lib and /lib64 - shared libraries 
+/usr - user specific application data . ex. thunderbird emails, browser data etc
+/var - log files, cached data
+
+sudo lshw - shows hardware information like ethernet controller manufacturer, other ethernet controller details, processor etc
+
+
+
+
+   
+
 
 
 

@@ -149,6 +149,75 @@ df -hP shows mounted file systems
 
 sudo lshw - shows hardware information like ethernet controller manufacturer, other ethernet controller details, processor etc
 
+PACKAGE MANAGEMENT:
+![image](https://user-images.githubusercontent.com/51059319/160051809-a641cbaf-2350-4269-b9b6-ca7cb4e1e80a.png)
+
+![image](https://user-images.githubusercontent.com/51059319/160052164-6fb7725e-607a-48cb-85cd-64e8df21d007.png)
+
+![image](https://user-images.githubusercontent.com/51059319/160052251-553aa922-5e56-40d0-887b-d1f8443076a4.png)
+
+rpm -ivh package.rpm - i is for install , V is for verbose
+rpm -e package.rpm - uninstall 
+rpm -Uvh package.rpm - Upgrade
+rpm -q package.rpm - Query a package
+rpm -Vf <pathToFile> - Verifying a package
+rpm does not install any dependencies
+
+YUM - Yellowdog updater modifier - Uses rpm in the background
+/etc/yum/repos.d - Create repository in this directory to install packages that are not available on official repo
+repository file extension - .repo
+yum repolist - shows all repos added to the system
+yum provides packagename - FIND which package provides a specific command
+yum install
+yum remove
+yum update packagename
+yum update - updates all packages and dependencies
+
+dpkg -i package
+dpkg -r
+dpkg -l - list the dependency
+dpkg -s - status of package
+dpkg -p - display details about package. Ex. version , maintainer
+
+APT - advanced package manager and is better than apt-get. Frontend package manager that relies on dpkg. 
+apt install packagename
+apt-get install packagename
+
+Repos are configured at /etc/apt/sources.list
+
+apt update - updates the package information from all sources . Use this on fresh OS and after adding a repo source
+apt upgrade - upgrade packages
+apt edit-sources  - add/remove repo source
+apt remove package
+apt search packagename - searches for packages or commands from the repo source
+apt list - lists all packages
+
+FILE COMPRESSION AND ARCHIVAL:
+
+du -sh filename - displays size of a file in MB
+ls -lh filename - similar as du
+tar - tape archive
+tar -cf file.tar file1 file2 file3 - c for compression, f for filename
+tar -tf - view the files inside .tar file
+tar -xf - extract files from tar file
+tar -zcf file.tar file1 file2 file3 - compress and reduce the size of the file
+
+COMPRESSION: 
+bzip2 filename - Compress and reduce file size. Adds .bz2 extension to the file
+bunzip2 filename.bz2 - uncompressing files 
+
+gzip filename
+gunzip filename.gz
+
+xz filename
+unxz filename.xz
+
+zcat/bzcat/xzcat allows using the file without uncompressing them
+
+
+
+
+
 
 
 

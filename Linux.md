@@ -214,6 +214,34 @@ unxz filename.xz
 
 zcat/bzcat/xzcat allows using the file without uncompressing them
 
+SEARCHING FILES:
+
+locate city.txt - depends on database mlocate.db which is not updated immediately
+updatedb - to update mlocate.db database 
+find /home -name city.txt 
+
+Grep - used to search text within file
+grep keyword file.txt - returns only the line containing the keyword. Command is case sensitive, use -i for case insensitive. This also returns the line which has the "keywordfile" text
+grep -w keyword file.txt - returns only the line that contains keyword as a word 
+grep -r "keyword" /home/ankit - looks for all files containing keyword in the entire directory
+grep -v "keyword" file.txt - displays the lines of file that does not contain keyword
+grep -A1 keyword file.txt - prints the line that contains keyword and one additional line above it as we are using A1
+grep -B2 keyword file.txt - prints the line that contains keyword and two additional line below it as we are using B2..
+grep -A2 -B2 keyword file.txt can also be used
+
+![image](https://user-images.githubusercontent.com/51059319/162117781-0439b498-609a-46d4-96fc-2126e98ee582.png)
+
+redirect standard output to file
+echo "hello" > file.txt , >> to append
+redirect standard error
+echo "Error1" 2> file.txt , 2>> to append
+
+| can be used to use standard output from one command to the other
+
+echo "text" | tee file.txt - tee command can also be used to redirect standard output to a file.. with tee command, the output is printed first and then text is redirected. use tee -a file.txt to append the contents of the file
+
+
+
 
 
 

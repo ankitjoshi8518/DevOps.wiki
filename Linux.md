@@ -198,9 +198,11 @@ du -sh filename - displays size of a file in MB
 ls -lh filename - similar as du
 tar - tape archive
 tar -cf file.tar file1 file2 file3 - c for compression, f for filename
+gzip file.tar - compresses the file using gzip .. file extension changes to file.tar.gz
 tar -tf - view the files inside .tar file
 tar -xf - extract files from tar file
 tar -zcf file.tar file1 file2 file3 - compress and reduce the size of the file
+
 
 COMPRESSION: 
 bzip2 filename - Compress and reduce file size. Adds .bz2 extension to the file
@@ -218,7 +220,7 @@ SEARCHING FILES:
 
 locate city.txt - depends on database mlocate.db which is not updated immediately
 updatedb - to update mlocate.db database 
-find /home -name city.txt 
+find /home -name city.txt  - finding file within directory
 
 Grep - used to search text within file
 grep keyword file.txt - returns only the line containing the keyword. Command is case sensitive, use -i for case insensitive. This also returns the line which has the "keywordfile" text

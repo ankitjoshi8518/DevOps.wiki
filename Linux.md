@@ -242,11 +242,14 @@ echo "Error1" 2> file.txt , 2>> to append
 
 echo "text" | tee file.txt - tee command can also be used to redirect standard output to a file.. with tee command, the output is printed first and then text is redirected. use tee -a file.txt to append the contents of the file
 
+NETWORKING IN LINUX:
 
-
-
-
-
+ip link # list and modify interfaces
+ip addr add 192.168.10.11/24 dev eth0 # assigning IP address to network interface
+route #print kernel route
+ip route add 192.168.2.0/24 via 192.168.1.1 #access to 2.0/24 network is available via 192.168.1.1
+ip route add default via 192.168.1.1 #0.0.0.0/24 or default OR sudo ip r add default via 172.16.238.1
+for permanent changes: /etc/network/interfaces
 
 
 

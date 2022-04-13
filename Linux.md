@@ -283,6 +283,14 @@ groupdel developers
 
 ![image](https://user-images.githubusercontent.com/51059319/163098622-fc3158d1-eb0e-48de-b24b-c35358a396a2.png)
 
+![image](https://user-images.githubusercontent.com/51059319/163099404-8f5e6dde-2950-40a8-a518-920d97c74baa.png)
+
+![image](https://user-images.githubusercontent.com/51059319/163099415-556e5448-c0c5-42d6-8c33-c1991381a502.png)
+
+![image](https://user-images.githubusercontent.com/51059319/163099440-6718466d-9e0d-4ebf-ad2f-2c38b5f3fcf5.png)
+
+
+
 sudo useradd -u 1010 -g 1010 -s /bin/sh john = set specific userid and primary group id and default shell
 
  

@@ -289,9 +289,14 @@ groupdel developers
 
 ![image](https://user-images.githubusercontent.com/51059319/163099440-6718466d-9e0d-4ebf-ad2f-2c38b5f3fcf5.png)
 
-
-
 sudo useradd -u 1010 -g 1010 -s /bin/sh john = set specific userid and primary group id and default shell
+
+![image](https://user-images.githubusercontent.com/51059319/163101210-3fa4f633-888d-463d-8683-93f8b4cfda6a.png)
+
+ls -l = shows files and folders in the directory along with permissions
+ls -ld = shows file and folders with permissions in the directory
+OS checks if the user is the owner, then only owner permissions will apply, if user is not owner but a member of group, then only group permissions apply. Otherwise others permission applies.
+Execute permission for directory is required to cd into the directory.
 
  
 

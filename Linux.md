@@ -223,7 +223,7 @@ updatedb - to update mlocate.db database
 find /home -name city.txt  - finding file within directory
 
 Grep - used to search text within file
-grep keyword file.txt - returns only the line containing the keyword. Command is case sensitive, use -i for case insensitive. This also returns the line which has the "keywordfile" text
+grep keyword file.txt - returns only the line containing the keyword. Command is case sensitive, use -i for case insensitive. This also returns the line which has the "Keywordfile" text
 grep -w keyword file.txt - returns only the line that contains keyword as a word 
 grep -r "keyword" /home/ankit - looks for all files containing keyword in the entire directory
 grep -v "keyword" file.txt - displays the lines of file that does not contain keyword
@@ -251,8 +251,41 @@ ip route add 192.168.2.0/24 via 192.168.1.1 #access to 2.0/24 network is availab
 ip route add default via 192.168.1.1 #0.0.0.0/24 or default OR sudo ip r add default via 172.16.238.1
 for permanent changes: /etc/network/interfaces
 
+OS SECURITY:
+each user has UID and info about users is stored at /etc/passwd file
+group has GID and information about groups is stored at /etc/group file
+id - displays information about a user
+system accounts - ex ssh, mail
+Service accounts
+who - all logged in users
+last - date time when system was last rebooted
+su - command can be used to switch user but it needs password of the user that we are switching to
+USers in sudoers file can run sudo command
+Users can be prevented to login to the shell directly as root users as shown below:
 
+![image](https://user-images.githubusercontent.com/51059319/163097541-e5119c9c-76aa-4de6-9bcc-26ccfa747857.png)
 
+![image](https://user-images.githubusercontent.com/51059319/163097780-33aededc-ba75-44cd-a23a-9245bea49d44.png)
+
+useradd username - create new local user with default shell and home directory
+passwd username - set password for the user
+whoami - know logged in user
+passwd - change password for logged in user
+
+![image](https://user-images.githubusercontent.com/51059319/163098085-6763ccdf-fb71-4f9c-b57d-738ae24c62b3.png)
+
+userdel username
+groupadd -g 1004 developers
+groupdel developers
+
+/etc/passwd file - all users have read access but only root users have access to write to it
+/etc/shadow - hashed passwords
+
+![image](https://user-images.githubusercontent.com/51059319/163098622-fc3158d1-eb0e-48de-b24b-c35358a396a2.png)
+
+sudo useradd -u 1010 -g 1010 -s /bin/sh john = set specific userid and primary group id and default shell
+
+ 
 
    
 

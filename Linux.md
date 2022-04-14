@@ -298,6 +298,40 @@ ls -ld = shows file and folders with permissions in the directory
 OS checks if the user is the owner, then only owner permissions will apply, if user is not owner but a member of group, then only group permissions apply. Otherwise others permission applies.
 Execute permission for directory is required to cd into the directory.
 
+ssh-keygen = create public private keypair.. 
+private key is kept in our system while public key can be copied to the server using utility ssh-copy-id username@hostname
+scp /home/bob/folder server:/home/destinationpath = secure copy using certificate from local system to server without doing ssh
+
+IPTABLES is the command line utility to setup firewall rules. Later firewalld is used for managing firewall but firewalld uses iptables in backend:
+sudo iptables -A INPUT -p TCP -s sourceip --dport portno -j ACCEPT = input for incoming traffic 
+sudo iptables -A INPUT -j DROP = drop all other incoming requests
+sudo iptables -A OUTPUT -p TCP -d 172.16.238.11 --dport 5432 -j ACCEPT = allow outgoing traffic to specific destination
+sudo iptables -A OUTPUT -p tcp --dport 443 -j DROP = drop traffic on specific destination port
+
+-A in above commands is to append the rule at the bottom of the chain
+-I instead of -A is used to insert the rule at the top of the chain
+
+IPTABLES -D OUTPUT 5 = delete 5th line on OUTPUT chain
+
+CRONJOBS:
+
+crontab -l = list all cron jobs for currently logged in user
+sudo crontab -l = lists cron jobs for root user
+crontab -e = edit cronjobs for logged in user
+tail /var/log/syslog = check logs if the cron job ran successfully
+
+![image](https://user-images.githubusercontent.com/51059319/163467740-36814acc-91da-497d-8ac8-187495727628.png)
+
+LINUX STORAGE:
+
+
+![image](https://user-images.githubusercontent.com/51059319/163468629-c44f3074-93a1-4e5e-bf49-e1e987ded4cf.png)
+
+fdisk -l /dev/sda lists the disk
+MBR - 2 TB per drive max and supports only 4 primary partitions
+gdisk /dev/sdb = create partitions, n for new partition, 
+gdisk -l
+
  
 
    

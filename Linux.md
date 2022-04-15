@@ -332,6 +332,14 @@ MBR - 2 TB per drive max and supports only 4 primary partitions
 gdisk /dev/sdb = create partitions, n for new partition, 
 gdisk -l
 
+SYSTEMD
+By default any new service that is created will run as root user
+Adding a new service file in /etc/systemd/system/myapp.service is called service unit
+systemctl daemon-reload = loads the service unit file again after changes are made to it
+
+![image](https://user-images.githubusercontent.com/51059319/163589351-120e7308-4d73-44a1-b9bd-de05bb7a4033.png)
+
+
  
 
    

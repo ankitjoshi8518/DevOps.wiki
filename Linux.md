@@ -344,6 +344,16 @@ blkid /dev/sdb1 = displays details about the filesystem and UUID
 
 ![image](https://user-images.githubusercontent.com/51059319/163592307-983cc50f-cf12-4b71-906b-3411a7020633.png)
 
+![image](https://user-images.githubusercontent.com/51059319/163592987-45fee99c-92e0-49e7-94b2-5d49a49ce9b4.png)
+
+LVM - Logical volumes .. volumes can be resized very easily
+apt install lvm2 
+![image](https://user-images.githubusercontent.com/51059319/163593323-96848d64-1fe5-40f6-8abc-57b4e6a4bb71.png)
+
+![image](https://user-images.githubusercontent.com/51059319/163593422-25829630-3eef-4e85-a376-d46f6abb5d90.png)
+
+![image](https://user-images.githubusercontent.com/51059319/163593527-f58c545c-b8a2-46a8-b7df-163fa1ae52d5.png)
+
 
 
 

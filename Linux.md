@@ -332,6 +332,25 @@ MBR - 2 TB per drive max and supports only 4 primary partitions
 gdisk /dev/sdb = create partitions, n for new partition, 
 gdisk -l
 
+![image](https://user-images.githubusercontent.com/51059319/163591317-655c9b7b-d5fa-494f-8751-ed322fd4c8d6.png)
+
+mkfs.ext4 /dev/sdb1 = creates file system
+mkdir /mnt/newfilesystem
+mount /mnt/sdb1 /mnt/newfilesystem
+
+![image](https://user-images.githubusercontent.com/51059319/163591606-6ea22820-a39f-4dbc-987a-d2d738f6aec1.png)
+
+blkid /dev/sdb1 = displays details about the filesystem and UUID
+
+![image](https://user-images.githubusercontent.com/51059319/163592307-983cc50f-cf12-4b71-906b-3411a7020633.png)
+
+
+
+
+
+
+
+
 SYSTEMD
 By default any new service that is created will run as root user
 Adding a new service file in /etc/systemd/system/myapp.service is called service unit
@@ -339,8 +358,14 @@ systemctl daemon-reload = loads the service unit file again after changes are ma
 
 ![image](https://user-images.githubusercontent.com/51059319/163589351-120e7308-4d73-44a1-b9bd-de05bb7a4033.png)
 
+systemctl edit myapp.service --full = any change made like this does not need daemon-reload
 
- 
+systemctl list-units --all = lists all service units including active as --all is specified
+
+journalctl -u myapp.service = shows logs for service
+
+
+
 
    
 

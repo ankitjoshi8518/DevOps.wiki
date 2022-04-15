@@ -357,10 +357,13 @@ apt install lvm2
 
 ![image](https://user-images.githubusercontent.com/51059319/163593727-5c0f7ad3-6a4d-4b22-a587-5cd1f2338369.png)
 
+pvcreate, pvdisplay, vgcreate, vgdisplay, lvcreate, lvdisplay
+![image](https://user-images.githubusercontent.com/51059319/163594531-9832662c-5767-4a04-8d30-a85945b78d85.png)
 
+![image](https://user-images.githubusercontent.com/51059319/163594695-60b492cc-3894-484b-9f8f-bd7d35c29b3a.png)
 
-
-
+Identify the port being used by an application:
+netstat -natulp | grep postgres | grep LISTEN
 
 
 SYSTEMD

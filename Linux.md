@@ -355,6 +355,8 @@ apt install lvm2
 ![image](https://user-images.githubusercontent.com/51059319/163593527-f58c545c-b8a2-46a8-b7df-163fa1ae52d5.png)
 
 
+![image](https://user-images.githubusercontent.com/51059319/163593727-5c0f7ad3-6a4d-4b22-a587-5cd1f2338369.png)
+
 
 
 

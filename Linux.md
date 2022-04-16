@@ -200,9 +200,8 @@ tar - tape archive
 tar -cf file.tar file1 file2 file3 - c for compression, f for filename
 gzip file.tar - compresses the file using gzip .. file extension changes to file.tar.gz
 tar -tf - view the files inside .tar file
-tar -xf - extract files from tar file
+tar -xf - extract files from tar file no matter what the compression type is, file.tar.gz, file.tag.bgz etc
 tar -zcf file.tar file1 file2 file3 - compress and reduce the size of the file
-
 
 COMPRESSION: 
 bzip2 filename - Compress and reduce file size. Adds .bz2 extension to the file
